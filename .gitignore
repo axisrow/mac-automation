@@ -1,0 +1,6 @@
+# Captures of a real game window and the local test that reads them
+bitburner/test-snapshot.txt
+bitburner/test-terminal-snapshot.txt
+bitburner/test-real-captures.applescript
+# File sync tool of the game: configuration, logs, process id
+bitburner/filesync/

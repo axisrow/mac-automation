@@ -1,0 +1,231 @@
+0	AXWindow	1	Bitburner
+1	AXGroup	1	
+2	AXList	1	
+3	AXGroup	1	
+4	AXButton	1	Bitburner v0.0.0 (0000000)	1	20
+3	AXGroup	1	
+4	AXButton	1	Взлом	1	68
+3	AXGroup	1	
+4	AXButton	1	Терминал	1	116
+3	AXGroup	1	
+4	AXButton	1	Редактор скриптов	1	164
+3	AXGroup	1	
+4	AXButton	1	Активные скрипты	4	212
+3	AXGroup	1	
+4	AXButton	1	Персонаж	1	260
+3	AXGroup	1	
+4	AXButton	1	Характеристики	1	308
+3	AXGroup	1	
+4	AXButton	1	Настройки	1	356
+2	AXTable	1	
+3	AXRow	1	
+4	AXGroup	1	
+5	AXGroup	1	
+6	AXStaticText	1	Общее производство с последней установки аугментаций:
+4	AXGroup	1	
+5	AXGroup	1	
+6	AXStaticText	1	$9.876m
+4	AXGroup	1	
+5	AXGroup	1	
+6	AXStaticText	1	(
+6	AXStaticText	1	$123.456
+6	AXStaticText	1	 / сек
+6	AXStaticText	1	)
+2	AXGroup	1	
+3	AXStaticText	1	1-5 of 5
+2	AXButton	1	
+2	AXButton	1	
+2	AXButton	1	
+2	AXButton	1	
+2	AXGroup	1	
+3	AXStaticText	1	Серверов/стр.:
+2	AXGroup	1	
+3	AXComboBox	1	10
+2	AXGroup	1	
+3	AXStaticText	1	Скриптов/стр.:
+2	AXGroup	1	
+3	AXComboBox	1	10
+2	AXGroup	1	
+3	AXTextField	1	
+2	AXList	1	
+3	AXButton	1	home [||||||||||---]
+3	AXButton	1	sigma-cosmetics [||||||||||---]
+3	AXStaticText	1	Displaying scripts 1-1 of 1
+3	AXButton	1	
+3	AXButton	1	
+3	AXButton	1	
+3	AXButton	1	
+3	AXList	1	
+4	AXButton	1	└ bn1-four-income.js (8.00GB) ["sigma-cosmetics"]
+3	AXButton	1	joesguns [||||||||||---]
+3	AXStaticText	1	Displaying scripts 1-1 of 1
+3	AXButton	1	
+3	AXButton	1	
+3	AXButton	1	
+3	AXButton	1	
+3	AXList	1	
+4	AXButton	1	└ bn1-four-income.js (8.00GB) ["joesguns"]
+4	AXGroup	1	
+5	AXGroup	1	
+6	AXGroup	1	└ Потоков:
+7	AXGroup	1	
+8	AXStaticText	1	└ Потоков:
+6	AXGroup	1	4 (2.00GB each)
+7	AXGroup	1	
+8	AXStaticText	1	4 (2.00GB each)
+5	AXGroup	1	
+6	AXGroup	1	└ Args: ["joesguns"]
+7	AXGroup	1	
+8	AXStaticText	1	└ Args: ["joesguns"]
+5	AXGroup	1	
+6	AXGroup	1	└ Время в сети:
+7	AXGroup	1	
+8	AXStaticText	1	└ Время в сети:
+6	AXGroup	1	1 ч 0 мин 0 сек
+7	AXGroup	1	
+8	AXStaticText	1	1 ч 0 мин 0 сек
+5	AXGroup	1	
+6	AXGroup	1	└ Суммарная добыча в сети:
+7	AXGroup	1	
+8	AXStaticText	1	└ Суммарная добыча в сети:
+6	AXGroup	1	$2.000m
+7	AXGroup	1	
+8	AXStaticText	1	$2.000m
+5	AXGroup	1	
+6	AXGroup	1	└ Суммарная добыча оффлайн:
+7	AXGroup	1	
+8	AXStaticText	1	└ Суммарная добыча оффлайн:
+6	AXGroup	1	$10.000
+7	AXGroup	1	
+8	AXStaticText	1	$10.000
+4	AXButton	1	LOG
+4	AXButton	1	
+3	AXButton	1	hong-fang-tea [||||||||||---]
+3	AXStaticText	1	Displaying scripts 1-1 of 1
+3	AXButton	1	
+3	AXButton	1	
+3	AXButton	1	
+3	AXButton	1	
+3	AXList	1	
+4	AXButton	1	└ bn1-four-income.js (8.00GB) ["hong-fang-tea"]
+4	AXGroup	1	
+5	AXGroup	1	
+6	AXGroup	1	└ Потоков:
+7	AXGroup	1	
+8	AXStaticText	1	└ Потоков:
+6	AXGroup	1	4 (2.00GB each)
+7	AXGroup	1	
+8	AXStaticText	1	4 (2.00GB each)
+5	AXGroup	1	
+6	AXGroup	1	└ Args: ["hong-fang-tea"]
+7	AXGroup	1	
+8	AXStaticText	1	└ Args: ["hong-fang-tea"]
+5	AXGroup	1	
+6	AXGroup	1	└ Время в сети:
+7	AXGroup	1	
+8	AXStaticText	1	└ Время в сети:
+6	AXGroup	1	1 ч 0 мин 0 сек
+7	AXGroup	1	
+8	AXStaticText	1	1 ч 0 мин 0 сек
+5	AXGroup	1	
+6	AXGroup	1	└ Суммарная добыча в сети:
+7	AXGroup	1	
+8	AXStaticText	1	└ Суммарная добыча в сети:
+6	AXGroup	1	$1.500m
+7	AXGroup	1	
+8	AXStaticText	1	$1.500m
+5	AXGroup	1	
+6	AXGroup	1	└ Суммарная добыча оффлайн:
+7	AXGroup	1	
+8	AXStaticText	1	└ Суммарная добыча оффлайн:
+6	AXGroup	1	$10.000
+7	AXGroup	1	
+8	AXStaticText	1	$10.000
+4	AXButton	1	LOG
+4	AXButton	1	
+3	AXButton	1	harakiri-sushi [||||||||||---]
+3	AXStaticText	1	Displaying scripts 1-1 of 1
+3	AXButton	1	
+3	AXButton	1	
+3	AXButton	1	
+3	AXButton	1	
+3	AXList	1	
+4	AXButton	1	└ bn1-four-income.js (8.00GB) ["harakiri-sushi"]
+4	AXGroup	1	
+5	AXGroup	1	
+6	AXGroup	1	└ Потоков:
+7	AXGroup	1	
+8	AXStaticText	1	└ Потоков:
+6	AXGroup	1	4 (2.00GB each)
+7	AXGroup	1	
+8	AXStaticText	1	4 (2.00GB each)
+5	AXGroup	1	
+6	AXGroup	1	└ Args: ["harakiri-sushi"]
+7	AXGroup	1	
+8	AXStaticText	1	└ Args: ["harakiri-sushi"]
+5	AXGroup	1	
+6	AXGroup	1	└ Время в сети:
+7	AXGroup	1	
+8	AXStaticText	1	└ Время в сети:
+6	AXGroup	1	1 ч 0 мин 0 сек
+7	AXGroup	1	
+8	AXStaticText	1	1 ч 0 мин 0 сек
+5	AXGroup	1	
+6	AXGroup	1	└ Суммарная добыча в сети:
+7	AXGroup	1	
+8	AXStaticText	1	└ Суммарная добыча в сети:
+6	AXGroup	1	$3.000m
+7	AXGroup	1	
+8	AXStaticText	1	$3.000m
+5	AXGroup	1	
+6	AXGroup	1	└ Суммарная добыча оффлайн:
+7	AXGroup	1	
+8	AXStaticText	1	└ Суммарная добыча оффлайн:
+6	AXGroup	1	$10.000
+7	AXGroup	1	
+8	AXStaticText	1	$10.000
+4	AXButton	1	LOG
+4	AXButton	1	
+3	AXButton	1	foodnstuff [||||||||||---]
+3	AXStaticText	1	Displaying scripts 1-1 of 1
+3	AXButton	1	
+3	AXButton	1	
+3	AXButton	1	
+3	AXButton	1	
+3	AXList	1	
+4	AXButton	1	└ bn1-four-income.js (8.00GB) ["harakiri-sushi"]
+4	AXGroup	1	
+5	AXGroup	1	
+6	AXGroup	1	└ Потоков:
+7	AXGroup	1	
+8	AXStaticText	1	└ Потоков:
+6	AXGroup	1	4 (2.00GB each)
+7	AXGroup	1	
+8	AXStaticText	1	4 (2.00GB each)
+5	AXGroup	1	
+6	AXGroup	1	└ Args: ["harakiri-sushi"]
+7	AXGroup	1	
+8	AXStaticText	1	└ Args: ["harakiri-sushi"]
+5	AXGroup	1	
+6	AXGroup	1	└ Время в сети:
+7	AXGroup	1	
+8	AXStaticText	1	└ Время в сети:
+6	AXGroup	1	1 ч 0 мин 0 сек
+7	AXGroup	1	
+8	AXStaticText	1	1 ч 0 мин 0 сек
+5	AXGroup	1	
+6	AXGroup	1	└ Суммарная добыча в сети:
+7	AXGroup	1	
+8	AXStaticText	1	└ Суммарная добыча в сети:
+6	AXGroup	1	$500.000k
+7	AXGroup	1	
+8	AXStaticText	1	$500.000k
+5	AXGroup	1	
+6	AXGroup	1	└ Суммарная добыча оффлайн:
+7	AXGroup	1	
+8	AXStaticText	1	└ Суммарная добыча оффлайн:
+6	AXGroup	1	$10.000
+7	AXGroup	1	
+8	AXStaticText	1	$10.000
+4	AXButton	1	LOG
+4	AXButton	1	
